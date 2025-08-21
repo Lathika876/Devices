@@ -1,0 +1,30 @@
+// Inner Device class
+	    static class Device {
+	        private String name;
+
+	        public Device(String name) {
+	            this.name = name;
+	        }
+
+	        public void reset() {
+	            System.out.println(name + " has been reset.");
+	        }
+	    }
+
+	    // Static utility method to reset all devices
+	    public static void resetAllDevices(List<Device> devices) {
+	        for (Device device : devices) {
+	            device.reset();
+	        }
+	    }
+
+	    // Main method
+	    public static void main(String[] args) {
+	        List<Device> devices = new ArrayList<>();
+	        devices.add(new Device("Printer"));
+	        devices.add(new Device("Scanner"));
+	        devices.add(new Device("Router"));
+
+	        // Call the static method
+	        resetAllDevices(devices);
+	    }
